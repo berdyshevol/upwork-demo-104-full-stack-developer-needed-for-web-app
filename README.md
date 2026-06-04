@@ -1,5 +1,9 @@
 # Feature & Bug Tracker — Full-Stack Demo
 
+## Live demo
+
+https://upwork-demo-104-full-stack-develope.vercel.app
+
 A small **Issue Tracker** built with Next.js (App Router) + TypeScript + Tailwind. It demonstrates the full loop this job needs: a real frontend, a typed REST API, persistent server state, and bug-fix-friendly CRUD — all reviewable on a live URL in minutes.
 
 ## What it demonstrates
